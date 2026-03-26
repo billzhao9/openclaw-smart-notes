@@ -1,0 +1,41 @@
+{
+  "id": "openclaw-smart-notes",
+  "kind": "lifecycle",
+  "name": "Smart Notes (智能笔记)",
+  "description": "Intelligent note-taking plugin: auto-classify content, store to OpenViking memory + local filesystem. Supports text, links, files.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean" },
+      "storagePath": { "type": "string" },
+      "autoCapture": { "type": "boolean" },
+      "openviking": {
+        "type": "object",
+        "properties": {
+          "baseUrl": { "type": "string" },
+          "apiKey": { "type": "string" },
+          "agentId": { "type": "string" }
+        }
+      }
+    }
+  },
+  "uiHints": {
+    "enabled": { "label": "Enabled", "help": "Enable/disable smart notes" },
+    "storagePath": {
+      "label": "Storage Path",
+      "placeholder": "~/.openclaw/smart-notes",
+      "help": "Local directory for note files"
+    },
+    "autoCapture": {
+      "label": "Auto Capture",
+      "help": "Automatically detect note-worthy content in conversations and offer to save"
+    },
+    "openviking": {
+      "label": "OpenViking Config",
+      "help": "Auto-detected from openviking plugin if installed",
+      "advanced": true
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-smart-notes",
+  "version": "0.3.0",
+  "description": "Smart notes plugin for OpenClaw — auto-classify, store to OpenViking + local filesystem",
+  "author": {
+    "name": "Bill Zhao",
+    "email": "zhaodibill@gmail.com",
+    "url": "https://www.linkedin.com/in/billzhaodi/"
+  },
+  "type": "module",
+  "files": [
+    "*.ts",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "keywords": ["openclaw", "notes", "openviking", "knowledge-management"],
+  "license": "MIT"
+}
